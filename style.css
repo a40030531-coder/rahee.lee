@@ -108,6 +108,14 @@ body {
     margin: 0 auto;
 }
 
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: -1px;
+    text-align: center;
+}
+
 .masonry-gallery {
     column-count: 3;
     column-gap: 30px;
