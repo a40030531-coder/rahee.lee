@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이라희 포트폴리오 | 나의 일상, 그리고 우리의 이야기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">rahee<span>.</span>lee</div>
+        <ul class="nav-links">
+            <li><a href="#about" class="active">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="about">
+        <div class="hero-content">
+            <h1>나와 우리 강아지의<br>반짝이는 일상 기록.</h1>
+            <p>안녕하세요, 매일매일 강아지와 함께 소소한 행복을 만들어가는 이라희입니다.<br>
+            저희의 포근하고 따뜻한 순간들을 이곳에 담았습니다.</p>
+        </div>
+    </header>
+
+    <section class="gallery-section" id="gallery">
+        <div class="masonry-gallery">
+            <div class="gallery-item">
+                <img src="images/media__1775707917817.jpg" alt="귀여운 강아지">
+            </div>
+            <div class="gallery-item">
+                <img src="images/media__1775707969665.jpg" alt="라희님 일상 필터 사진">
+            </div>
+            <div class="gallery-item">
+                <img src="images/media__1775708245591.jpg" alt="딸기 장난감을 물고 있는 강아지">
+            </div>
+            <!-- More images can be added here easily -->
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 Lee Ra-hee. All rights reserved.</p>
+        <div class="social-links">
+            <a href="https://www.youtube.com/@%EC%9D%B4%EB%9D%BC%ED%9E%88-n2j" target="_blank">You Tube</a>
+            <a href="https://blog.naver.com/he0531" target="_blank">blog</a>
+        </div>
+    </footer>
+
+    <script>
+        // Simple parallax effect for hero text
+        window.addEventListener('scroll', () => {
+            const heroContent = document.querySelector('.hero-content');
+            let scrollPosition = window.pageYOffset;
+            heroContent.style.transform = `translateY(${scrollPosition * 0.4}px)`;
+            heroContent.style.opacity = 1 - (scrollPosition * 0.003);
+        });
+
+        // Add subtle load animation
+        document.addEventListener("DOMContentLoaded", () => {
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach((item, index) => {
+                setTimeout(() => {
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                }, 200 * index);
+            });
+        });
+    </script>
+</body>
+</html>
